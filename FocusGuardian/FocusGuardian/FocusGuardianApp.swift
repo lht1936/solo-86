@@ -4,16 +4,16 @@ import SwiftUI
 struct FocusGuardianApp: App {
     @StateObject private var focusStore = FocusStore()
     @StateObject private var audioEngine = AudioEngine()
+    @StateObject private var notificationManager = NotificationManager()
     private let windowManager = WindowManager()
-    private let notificationManager = NotificationManager()
 
     var body: some Scene {
         MenuBarExtra("FocusGuardian", systemImage: focusStore.currentSession != nil ? "brain.head.profile.fill" : "brain.head.profile") {
             MenuBarView(
                 focusStore: focusStore,
                 audioEngine: audioEngine,
-                windowManager: windowManager,
-                notificationManager: notificationManager
+                notificationManager: notificationManager,
+                windowManager: windowManager
             )
         }
         .menuBarExtraStyle(.window)

@@ -3,8 +3,8 @@ import SwiftUI
 struct MenuBarView: View {
     @ObservedObject var focusStore: FocusStore
     @ObservedObject var audioEngine: AudioEngine
+    @ObservedObject var notificationManager: NotificationManager
     let windowManager: WindowManager
-    let notificationManager: NotificationManager
 
     @State private var selectedTab: Tab = .focus
 
@@ -52,6 +52,7 @@ struct MenuBarView: View {
                 ModeSelectionView(
                     focusStore: focusStore,
                     audioEngine: audioEngine,
+                    notificationManager: notificationManager,
                     onStart: startFocus
                 )
             case .history:

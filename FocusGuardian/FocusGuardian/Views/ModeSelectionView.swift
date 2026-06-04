@@ -3,6 +3,7 @@ import SwiftUI
 struct ModeSelectionView: View {
     @ObservedObject var focusStore: FocusStore
     @ObservedObject var audioEngine: AudioEngine
+    @ObservedObject var notificationManager: NotificationManager
     let onStart: (FocusMode) -> Void
 
     @State private var selectedMode: FocusMode = .writing
@@ -43,6 +44,23 @@ struct ModeSelectionView: View {
                     Label("暂停通知", systemImage: "bell.slash")
                 }
                 .toggleStyle(.checkbox)
+
+                if enableDND && notificationManager.needsAccessibilityPermission {
+                    HStack(spacing: 6) {
+                        Image(systemName: "exclamationmark.triangle.fill")
+                            .foregroundColor(.orange)
+                        Text("需要辅助功能权限才能暂停通知")
+                            .font(.caption2)
+                            .foregroundColor(.secondary)
+                        Button("授权") {
+                            notificationManager.requestAccessibilityPermission()
+                        }
+                        .font(.caption2)
+                        .buttonStyle(.bordered)
+                        .controlSize(.mini)
+                    }
+                    .padding(.leading, 24)
+                }
 
                 Toggle(isOn: $playNoise) {
                     Label("播放\(selectedMode.noiseType.displayName)", systemImage: "speaker.wave.2")
