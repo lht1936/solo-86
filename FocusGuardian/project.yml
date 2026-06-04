@@ -1,0 +1,35 @@
+name: FocusGuardian
+options:
+  bundleIdPrefix: com.focusguardian
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+
+targets:
+  FocusGuardian:
+    type: application
+    platform: macOS
+    sources:
+      - FocusGuardian
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.focusguardian.app
+        INFOPLIST_FILE: FocusGuardian/Info.plist
+        CODE_SIGN_ENTITLEMENTS: FocusGuardian/FocusGuardian.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+        ENABLE_PREVIEWS: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+      configs:
+        debug:
+          CODE_SIGN_IDENTITY: "-"
+        release:
+          CODE_SIGN_IDENTITY: "-"

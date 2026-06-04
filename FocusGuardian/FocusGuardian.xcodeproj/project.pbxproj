@@ -1,0 +1,380 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09FEE2521DB528A1B92E86D1 /* FocusStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3C59E00EA93BE1AA863B0FE /* FocusStore.swift */; };
+		1328A52CA80B74834BC0565D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB5FB61A767D20AE513E6458 /* SettingsView.swift */; };
+		21756E7FDEC0C0661F52C5C2 /* FocusMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9594EDB25F76A1C40CC030A4 /* FocusMode.swift */; };
+		28A3E2118C1AE36EF3B9524D /* ModeSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E90130031E6151D5EFA813F6 /* ModeSelectionView.swift */; };
+		3009E318B7F6927E540FE430 /* FocusGuardianApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2607E2E4264A350C65096751 /* FocusGuardianApp.swift */; };
+		43B84169913261EF7EF86449 /* FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94BF6A50097292E732B97B3F /* FocusSession.swift */; };
+		5936119E47235F2619BC4CBC /* ActiveSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 446585D89AF5AD8354D78D11 /* ActiveSessionView.swift */; };
+		A81A6D945766D7C8B9764D3E /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C50625B8311B29B892682C2D /* HistoryView.swift */; };
+		A9084CCA6573AAD476540629 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15CE0B4152C1F78F67AA63A4 /* AudioEngine.swift */; };
+		E68E2878876E1FEB596637B8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 353FAAFAB45A1DDBB5D4E5C8 /* Assets.xcassets */; };
+		E90D2FC3AB186FB85301FFA9 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EE1B7E03546213FB523A50E /* NotificationManager.swift */; };
+		F7F56D1569856C2ABC52A0FA /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36FC11CF05366F44BC607670 /* MenuBarView.swift */; };
+		FF688F044C78B3CF3803985D /* WindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB73F518DFF40E5F21A11F25 /* WindowManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15CE0B4152C1F78F67AA63A4 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
+		1643C0313E62E8FA01BE520F /* FocusGuardian.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FocusGuardian.entitlements; sourceTree = "<group>"; };
+		2607E2E4264A350C65096751 /* FocusGuardianApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusGuardianApp.swift; sourceTree = "<group>"; };
+		353FAAFAB45A1DDBB5D4E5C8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		36FC11CF05366F44BC607670 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		446585D89AF5AD8354D78D11 /* ActiveSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveSessionView.swift; sourceTree = "<group>"; };
+		56E498BBBAB6A4D7B776ECF9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		65ABF4D332E2760C3C68D00C /* FocusGuardian.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusGuardian.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8EE1B7E03546213FB523A50E /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		94BF6A50097292E732B97B3F /* FocusSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusSession.swift; sourceTree = "<group>"; };
+		9594EDB25F76A1C40CC030A4 /* FocusMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusMode.swift; sourceTree = "<group>"; };
+		C3C59E00EA93BE1AA863B0FE /* FocusStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusStore.swift; sourceTree = "<group>"; };
+		C50625B8311B29B892682C2D /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		E90130031E6151D5EFA813F6 /* ModeSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectionView.swift; sourceTree = "<group>"; };
+		EB73F518DFF40E5F21A11F25 /* WindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowManager.swift; sourceTree = "<group>"; };
+		FB5FB61A767D20AE513E6458 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4428B947F0BE628C83D874F9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				65ABF4D332E2760C3C68D00C /* FocusGuardian.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		62149D0B005E61F9CBE6EF5C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9594EDB25F76A1C40CC030A4 /* FocusMode.swift */,
+				94BF6A50097292E732B97B3F /* FocusSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7194232CE3C36131289A9C2A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				15CE0B4152C1F78F67AA63A4 /* AudioEngine.swift */,
+				C3C59E00EA93BE1AA863B0FE /* FocusStore.swift */,
+				8EE1B7E03546213FB523A50E /* NotificationManager.swift */,
+				EB73F518DFF40E5F21A11F25 /* WindowManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		78F9274A6C31DE7772D6ADBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				446585D89AF5AD8354D78D11 /* ActiveSessionView.swift */,
+				C50625B8311B29B892682C2D /* HistoryView.swift */,
+				36FC11CF05366F44BC607670 /* MenuBarView.swift */,
+				E90130031E6151D5EFA813F6 /* ModeSelectionView.swift */,
+				FB5FB61A767D20AE513E6458 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		801140ADF1F5DDC4940D2922 = {
+			isa = PBXGroup;
+			children = (
+				97FBF507F70D475D82BF4D09 /* FocusGuardian */,
+				4428B947F0BE628C83D874F9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		97FBF507F70D475D82BF4D09 /* FocusGuardian */ = {
+			isa = PBXGroup;
+			children = (
+				353FAAFAB45A1DDBB5D4E5C8 /* Assets.xcassets */,
+				1643C0313E62E8FA01BE520F /* FocusGuardian.entitlements */,
+				2607E2E4264A350C65096751 /* FocusGuardianApp.swift */,
+				56E498BBBAB6A4D7B776ECF9 /* Info.plist */,
+				62149D0B005E61F9CBE6EF5C /* Models */,
+				7194232CE3C36131289A9C2A /* Services */,
+				78F9274A6C31DE7772D6ADBE /* Views */,
+			);
+			path = FocusGuardian;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		74F913B8885A2B5BB10C66AA /* FocusGuardian */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E8BFC543FF5F4349EDC290B /* Build configuration list for PBXNativeTarget "FocusGuardian" */;
+			buildPhases = (
+				B94A92D1EF6502200CB627D1 /* Sources */,
+				CB85F24A000CC94D6EE203A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusGuardian;
+			packageProductDependencies = (
+			);
+			productName = FocusGuardian;
+			productReference = 65ABF4D332E2760C3C68D00C /* FocusGuardian.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		64F66F4939C2BD7FAFC15C61 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					74F913B8885A2B5BB10C66AA = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 72151FDEDA699D9190B0A019 /* Build configuration list for PBXProject "FocusGuardian" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 801140ADF1F5DDC4940D2922;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4428B947F0BE628C83D874F9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				74F913B8885A2B5BB10C66AA /* FocusGuardian */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CB85F24A000CC94D6EE203A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E68E2878876E1FEB596637B8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B94A92D1EF6502200CB627D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5936119E47235F2619BC4CBC /* ActiveSessionView.swift in Sources */,
+				A9084CCA6573AAD476540629 /* AudioEngine.swift in Sources */,
+				3009E318B7F6927E540FE430 /* FocusGuardianApp.swift in Sources */,
+				21756E7FDEC0C0661F52C5C2 /* FocusMode.swift in Sources */,
+				43B84169913261EF7EF86449 /* FocusSession.swift in Sources */,
+				09FEE2521DB528A1B92E86D1 /* FocusStore.swift in Sources */,
+				A81A6D945766D7C8B9764D3E /* HistoryView.swift in Sources */,
+				F7F56D1569856C2ABC52A0FA /* MenuBarView.swift in Sources */,
+				28A3E2118C1AE36EF3B9524D /* ModeSelectionView.swift in Sources */,
+				E90D2FC3AB186FB85301FFA9 /* NotificationManager.swift in Sources */,
+				1328A52CA80B74834BC0565D /* SettingsView.swift in Sources */,
+				FF688F044C78B3CF3803985D /* WindowManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1AE6213212234C600B7B30C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		423C2746B857AFACA51F16F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FocusGuardian/FocusGuardian.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FocusGuardian/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.focusguardian.app;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		7020855F0E9D6F92CA7E3C1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		8314D6409A9BB40E9048C238 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FocusGuardian/FocusGuardian.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FocusGuardian/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.focusguardian.app;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6E8BFC543FF5F4349EDC290B /* Build configuration list for PBXNativeTarget "FocusGuardian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				423C2746B857AFACA51F16F3 /* Debug */,
+				8314D6409A9BB40E9048C238 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		72151FDEDA699D9190B0A019 /* Build configuration list for PBXProject "FocusGuardian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AE6213212234C600B7B30C8 /* Debug */,
+				7020855F0E9D6F92CA7E3C1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 64F66F4939C2BD7FAFC15C61 /* Project object */;
+}
